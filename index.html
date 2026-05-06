@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dialy list tracker</title>
+    <link rel="stylesheet" href="./stylee.css">
+</head>
+<body>
+    <button type="button" id="theme">dark/light</button>
+    <div id="main-container">
+
+
+        <div id="header">
+            <h1>My Tasks</h1>
+            <span id="date"></span>
+        </div>
+
+
+        <span id="task-Count"></span>
+
+        
+        <form id="task-input">
+            <input id="enter-task" type="text" placeholder="Add a new task...">
+            <button id="add-task-button" type="submit">+  Add</button>
+        </form>
+
+
+        <div class="filters">
+            <button id="filter-All" class="btn" type="button">All <span id="all-count"></span></button>
+            <button id="filter-Active" class="btn" type="button">Active <span id="active-count"></span></button>
+            <button id="filter-Completed" class="btn" type="button">Completed <span id="completed-count"></span></button>
+        </div>
+
+        <p id="emptyMessage"></p>
+
+        <div id="dummy"></div>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
